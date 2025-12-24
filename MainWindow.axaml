@@ -1,0 +1,56 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        d:DesignWidth="1024"
+        d:DesignHeight="768"
+        x:Class="CafeAvalonia.MainWindow"
+        Title="CafeAvalonia"
+        WindowStartupLocation="CenterScreen"
+        MinWidth="800"
+        MinHeight="600">
+
+	<Grid RowDefinitions="Auto, *">
+		<!-- Горизонтальное меню -->
+		<Border Grid.Row="0" Background="#6a1b9a" Padding="15 25"
+                BoxShadow="0 2px 8px rgba(0,0,0,0.15)">
+			<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="40">
+				<Button Content="Меню" Classes="menuButton" Click="NavigateToMenu_Click"/>
+				<Button Content="Профиль" Classes="menuButton" Click="NavigateToProfile_Click"/>
+				<Button Content="Корзина" Classes="menuButton" Click="NavigateToCart_Click"/>
+				<Button Content="Админка" Name="AdminMenuItem" Classes="menuButton"
+                        Click="NavigateToAdmin_Click" IsVisible="False"/>
+				<Button Content="Выйти" Classes="menuButton logoutButton" Click="Logout_Click"/>
+			</StackPanel>
+		</Border>
+
+		<!-- Основная область контента -->
+		<Border Grid.Row="1" Background="#f8f8f8">
+			<ContentControl Name="ContentArea" />
+		</Border>
+	</Grid>
+
+	<Window.Styles>
+		<Style Selector="Button.menuButton">
+			<Setter Property="Background" Value="Transparent"/>
+			<Setter Property="BorderBrush" Value="Transparent"/>
+			<Setter Property="Foreground" Value="White"/>
+			<Setter Property="FontSize" Value="18"/>
+			<Setter Property="FontWeight" Value="SemiBold"/>
+			<Setter Property="Padding" Value="10 15"/>
+			<Setter Property="Cursor" Value="Hand"/>
+		</Style>
+		<Style Selector="Button.menuButton:pointerover">
+			<Setter Property="Background" Value="#8a2be2"/>
+			<Setter Property="Foreground" Value="White"/>
+			<Setter Property="CornerRadius" Value="8"/>
+		</Style>
+		<Style Selector="Button.menuButton.logoutButton">
+			<Setter Property="Background" Value="#e53935"/>
+		</Style>
+		<Style Selector="Button.menuButton.logoutButton:pointerover">
+			<Setter Property="Background" Value="#c62828"/>
+		</Style>
+	</Window.Styles>
+</Window>

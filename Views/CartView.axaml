@@ -1,0 +1,119 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="CafeAvalonia.CartView">
+	<Grid RowDefinitions="Auto, *, Auto" Background="#f8f8f8">
+		<TextBlock Grid.Row="0" Text="🛒 Ваша Корзина"
+                   FontSize="34" FontWeight="Bold"
+                   HorizontalAlignment="Center" Margin="20"
+                   Foreground="#333"/>
+
+		<!-- Список товаров в корзине -->
+		<Border Grid.Row="1" Margin="20" Padding="20" Background="White" CornerRadius="12"
+                BoxShadow="0 4px 15px rgba(0,0,0,0.1)">
+			<ScrollViewer>
+				<StackPanel>
+					<ItemsControl Name="CartItemsList" ItemsSource="{Binding CartItems}">
+						<ItemsControl.ItemTemplate>
+							<DataTemplate>
+								<Border BorderBrush="#e0e0e0" BorderThickness="0,0,0,1" Padding="15 0" Margin="0 0 0 10">
+									<Grid ColumnDefinitions="100, *, 120, 100, 50" VerticalAlignment="Center" Height="80">
+										<Image Grid.Column="0" Source="{Binding Dish.ImageUrl}"
+                                               Stretch="UniformToFill" Margin="0,5,0,5"
+                                               Width="80" Height="70"
+                                               Classes="roundedImage"/>
+										<!-- Класс для скругления изображения -->
+										<StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="15,0,0,0">
+											<TextBlock Text="{Binding Dish.Name}" FontWeight="SemiBold" FontSize="16" Foreground="#333"/>
+											<TextBlock Text="{Binding Dish.Price, StringFormat='{} {0:C0} руб.'}" FontSize="14" Foreground="#666"/>
+										</StackPanel>
+
+										<StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Right" Spacing="5">
+											<Button Content="-" Classes="quantityButton" Tag="{Binding Id}" Click="DecreaseQuantity_Click"/>
+											<TextBlock Text="{Binding Quantity}" FontSize="16" FontWeight="Bold" VerticalAlignment="Center"/>
+											<Button Content="+" Classes="quantityButton" Tag="{Binding Id}" Click="IncreaseQuantity_Click"/>
+										</StackPanel>
+
+										<TextBlock Grid.Column="3" Text="{Binding TotalPrice, StringFormat='{} {0:C0} руб.'}"
+                                                   FontSize="18" FontWeight="Bold" HorizontalAlignment="Right" VerticalAlignment="Center"
+                                                   Foreground="#6a1b9a"/>
+										<Button Grid.Column="4" Content="✖" Classes="deleteButton" Tag="{Binding Id}" Click="RemoveFromCart_Click"
+                                                HorizontalAlignment="Right" VerticalAlignment="Center"/>
+									</Grid>
+								</Border>
+							</DataTemplate>
+						</ItemsControl.ItemTemplate>
+					</ItemsControl>
+					<TextBlock Name="EmptyCartMessage" Text="Ваша корзина пуста."
+                               HorizontalAlignment="Center" Margin="50" FontSize="18"
+                               IsVisible="{Binding !HasItems}"/>
+				</StackPanel>
+			</ScrollViewer>
+		</Border>
+
+		<!-- Итог и кнопка оформления заказа -->
+		<Border Grid.Row="2" Background="White" Padding="20" BorderThickness="0,1,0,0" BorderBrush="#e0e0e0"
+                BoxShadow="0 -2px 10px rgba(0,0,0,0.05)">
+			<StackPanel Spacing="15">
+				<Grid ColumnDefinitions="*, Auto">
+					<TextBlock Grid.Column="0" Text="Итого:" FontSize="22" FontWeight="Bold" Foreground="#333"/>
+					<TextBlock Grid.Column="1" Text="{Binding TotalOrderAmount, StringFormat='{} {0:C0} руб.'}"
+                               Name="TotalAmountTextBlock" FontSize="22" FontWeight="Bold" Foreground="#6a1b9a"/>
+				</Grid>
+
+				<Button Content="Оформить заказ" Name="CheckoutButton" Click="CheckoutButton_Click"
+                        Height="55" Background="#ffc107" Foreground="White" CornerRadius="10"
+                        FontSize="20" FontWeight="Bold"
+                        IsEnabled="{Binding HasItems}">
+					<Button.Styles>
+						<Style Selector="Button:pointerover /template/ ContentPresenter">
+							<Setter Property="Background" Value="#ffa000"/>
+						</Style>
+					</Button.Styles>
+				</Button>
+			</StackPanel>
+		</Border>
+	</Grid>
+
+	<UserControl.Styles>
+		<Style Selector="Image.roundedImage">
+			<Setter Property="ClipToBounds" Value="True"/>
+			<Setter Property="RenderTransform" Value="scale(1)"/>
+			<Setter Property="Transitions">
+				<Transitions>
+					<TransformTransition Property="RenderTransform" Duration="0.2"/>
+				</Transitions>
+			</Setter>
+		</Style>
+		<Style Selector="Image.roundedImage:pointerover">
+			<Setter Property="RenderTransform" Value="scale(1.05)"/>
+		</Style>
+		<Style Selector="Button.quantityButton">
+			<Setter Property="Width" Value="30"/>
+			<Setter Property="Height" Value="30"/>
+			<Setter Property="CornerRadius" Value="5"/>
+			<Setter Property="Background" Value="#f0f0f0"/>
+			<Setter Property="Foreground" Value="#333"/>
+			<Setter Property="BorderThickness" Value="0"/>
+			<Setter Property="FontSize" Value="16"/>
+			<Setter Property="FontWeight" Value="Bold"/>
+		</Style>
+		<Style Selector="Button.quantityButton:pointerover">
+			<Setter Property="Background" Value="#e0e0e0"/>
+		</Style>
+		<Style Selector="Button.deleteButton">
+			<Setter Property="Background" Value="Transparent"/>
+			<Setter Property="BorderBrush" Value="Transparent"/>
+			<Setter Property="Foreground" Value="#e53935"/>
+			<Setter Property="FontSize" Value="16"/>
+			<Setter Property="FontWeight" Value="Bold"/>
+			<Setter Property="Padding" Value="5"/>
+		</Style>
+		<Style Selector="Button.deleteButton:pointerover">
+			<Setter Property="Background" Value="#ffebee"/>
+			<Setter Property="CornerRadius" Value="5"/>
+		</Style>
+		</UserControl.Styles>
+</UserControl>

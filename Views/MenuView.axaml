@@ -1,0 +1,111 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="1000" d:DesignHeight="700"
+             x:Class="CafeAvalonia.Views.MenuView">
+	<Grid RowDefinitions="Auto, Auto, *" Background="#f8f8f8">
+		<!-- Заголовок и элементы управления (поиск, фильтры) -->
+		<Border Grid.Row="0" Background="#ffffff" Padding="20"
+                BoxShadow="0 2px 10px rgba(0,0,0,0.05)"
+                BorderBrush="#e0e0e0" BorderThickness="0,0,0,1">
+			<StackPanel Spacing="15">
+				<TextBlock Text="🍽️ Наше Меню"
+                           FontSize="34"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           Foreground="#333" Margin="0,0,0,10"/>
+
+				<Grid ColumnDefinitions="*, Auto, Auto" HorizontalAlignment="Center" MaxWidth="900">
+					<TextBox Grid.Column="0" Name="SearchTextBox" Watermark="Поиск по названию или описанию..."
+                             Height="40" VerticalContentAlignment="Center"
+                             CornerRadius="20" Padding="15,0,15,0"
+                             Background="#f0f0f0" BorderBrush="#e0e0e0" BorderThickness="1"
+                             TextChanged="SearchTextBox_TextChanged"/>
+
+					<ComboBox Grid.Column="1" Name="CategoryFilterComboBox"
+                              Margin="15,0,0,0" Width="180" Height="40"
+                              VerticalContentAlignment="Center" HorizontalContentAlignment="Center"
+                              CornerRadius="20" Background="#f0f0f0" BorderBrush="#e0e0e0" BorderThickness="1"
+                              SelectionChanged="CategoryFilterComboBox_SelectionChanged"
+                              PlaceholderText="Категория">
+						<ComboBox.ItemTemplate>
+							<DataTemplate>
+								<TextBlock Text="{Binding Name}"/>
+							</DataTemplate>
+						</ComboBox.ItemTemplate>
+					</ComboBox>
+
+					<Button Grid.Column="2" Content="Сбросить" Name="ResetFiltersButton"
+                            Margin="15,0,0,0" Height="40"
+                            Background="#e0e0e0" Foreground="#333" CornerRadius="20"
+                            Click="ResetFiltersButton_Click"/>
+				</Grid>
+			</StackPanel>
+		</Border>
+
+		<!-- Фильтры по цене -->
+		<Border Grid.Row="1" Background="#ffffff" Padding="15" BorderBrush="#eee" BorderThickness="0,0,0,1">
+			<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="20">
+				<TextBlock Text="Цена:" VerticalAlignment="Center" FontSize="16" FontWeight="SemiBold" Foreground="#333"/>
+				<NumericUpDown Name="MinPriceFilter" Width="120" Increment="50" FormatString="C0"
+                               Value="{Binding MinPrice, Mode=TwoWay}"
+                               Minimum="0" Maximum="10000"
+                               ValueChanged="PriceFilter_ValueChanged"/>
+				<TextBlock Text="—" VerticalAlignment="Center" FontSize="16" Foreground="#333"/>
+				<NumericUpDown Name="MaxPriceFilter" Width="120" Increment="50" FormatString="C0"
+                               Value="{Binding MaxPrice, Mode=TwoWay}"
+                               Minimum="0" Maximum="10000"
+                               ValueChanged="PriceFilter_ValueChanged"/>
+			</StackPanel>
+		</Border>
+
+		<!-- Список блюд -->
+		<ScrollViewer Grid.Row="2" Margin="20">
+			<ItemsControl Name="DishesList" ItemsSource="{Binding FilteredDishes}">
+				<ItemsControl.ItemsPanel>
+					<ItemsPanelTemplate>
+						<WrapPanel Orientation="Horizontal" ItemWidth="280" ItemHeight="380"
+                                   HorizontalAlignment="Center" VerticalAlignment="Top"
+                                   Margin="0,10,0,0" Spacing="20"/>
+					</ItemsPanelTemplate>
+				</ItemsControl.ItemsPanel>
+
+				<ItemsControl.ItemTemplate>
+					<DataTemplate>
+						<Border Background="White" CornerRadius="12" Padding="15" Margin="5"
+                                BoxShadow="0 4px 15px rgba(0,0,0,0.1)"
+                                BorderBrush="#f0f0f0" BorderThickness="1">
+							<StackPanel Spacing="10">
+								<Border CornerRadius="8" ClipToBounds="True" Height="180" Background="#f5f5f5">
+									<Image Source="{Binding ImageUrl}" Stretch="UniformToFill" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+								</Border>
+								<TextBlock Text="{Binding Name}" FontWeight="Bold" FontSize="18" TextWrapping="Wrap"
+                                           Margin="0,5,0,0" Foreground="#333"/>
+								<TextBlock Text="{Binding Description}" FontSize="13" Foreground="#666"
+                                           TextWrapping="Wrap" MaxHeight="40" Opacity="0.8" />
+								<Grid ColumnDefinitions="*, Auto" Margin="0,5,0,0">
+									<TextBlock Grid.Column="0" Text="{Binding Price, StringFormat='{} {0:C0} руб.'}"
+                                               FontSize="20" FontWeight="Bold" VerticalAlignment="Center"
+                                               Foreground="#6a1b9a"/>
+									<Button Grid.Column="1" Content="В корзину"
+                                            Background="#ffc107" BorderBrush="#ffb300"
+                                            Foreground="White" CornerRadius="8" Padding="10,5"
+                                            Tag="{Binding Id}"
+                                            Click="OnAddToCartClick"
+                                            Cursor="Hand">
+										<Button.Styles>
+											<Style Selector="Button:pointerover /template/ ContentPresenter">
+												<Setter Property="Background" Value="#ffa000"/>
+											</Style>
+										</Button.Styles>
+									</Button>
+								</Grid>
+							</StackPanel>
+						</Border>
+					</DataTemplate>
+				</ItemsControl.ItemTemplate>
+			</ItemsControl>
+		</ScrollViewer>
+	</Grid>
+</UserControl>

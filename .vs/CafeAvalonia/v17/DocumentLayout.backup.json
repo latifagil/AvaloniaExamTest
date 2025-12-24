@@ -1,0 +1,487 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\loginview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\loginview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\checkoutwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\checkoutwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\checkoutwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\checkoutwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\cartview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\cartview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\cartview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\cartview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\menuview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\menuview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\menuview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\menuview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\loginview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\loginview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\messagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\messagebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\data\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:data\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\data\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:data\\dish.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\registerview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\registerview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\services\\dishservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:services\\dishservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\cafeavalonia.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:cafeavalonia.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\views\\registerview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:views\\registerview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\data\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:data\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\data\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:data\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|c:\\users\\gilaz\\source\\repos\\cafeavalonia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A688E1A-5BE6-4BAF-8604-8BAB734EC40D}|CafeAvalonia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1899577083:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CheckoutWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\CheckoutWindow.axaml",
+              "RelativeDocumentMoniker": "Views\\CheckoutWindow.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\CheckoutWindow.axaml*",
+              "RelativeToolTip": "Views\\CheckoutWindow.axaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-10T20:37:12.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckoutWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\CheckoutWindow.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\CheckoutWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\CheckoutWindow.axaml.cs*",
+              "RelativeToolTip": "Views\\CheckoutWindow.axaml.cs*",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAAADUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T20:37:12.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartView.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\CartView.axaml",
+              "RelativeDocumentMoniker": "Views\\CartView.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\CartView.axaml",
+              "RelativeToolTip": "Views\\CartView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-10T20:26:51.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\CartView.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\CartView.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\CartView.axaml.cs",
+              "RelativeToolTip": "Views\\CartView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T20:26:51.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Services\\AuthService.cs",
+              "RelativeToolTip": "Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T20:19:21.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\LoginView.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\LoginView.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\LoginView.axaml.cs",
+              "RelativeToolTip": "Views\\LoginView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:06:47.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\App.axaml",
+              "RelativeDocumentMoniker": "App.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\App.axaml",
+              "RelativeToolTip": "App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T20:05:06.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\App.axaml.cs",
+              "RelativeDocumentMoniker": "App.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\App.axaml.cs",
+              "RelativeToolTip": "App.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:32:13.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MessageBox.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\MessageBox.cs",
+              "RelativeDocumentMoniker": "Views\\MessageBox.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\MessageBox.cs",
+              "RelativeToolTip": "Views\\MessageBox.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T20:20:21.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MainWindow.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\MainWindow.axaml",
+              "RelativeToolTip": "MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-07T19:24:36.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\MainWindow.axaml.cs",
+              "RelativeToolTip": "MainWindow.axaml.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAiwAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:24:18.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\MenuView.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\MenuView.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\MenuView.axaml.cs",
+              "RelativeToolTip": "Views\\MenuView.axaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:27:44.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginView.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\LoginView.axaml",
+              "RelativeDocumentMoniker": "Views\\LoginView.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\LoginView.axaml",
+              "RelativeToolTip": "Views\\LoginView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-08T13:06:47.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MenuView.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\MenuView.axaml",
+              "RelativeDocumentMoniker": "Views\\MenuView.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\MenuView.axaml",
+              "RelativeToolTip": "Views\\MenuView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-08T20:27:44.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\Cart.cs",
+              "RelativeDocumentMoniker": "Data\\Cart.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\Cart.cs",
+              "RelativeToolTip": "Data\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T19:59:05.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\RegisterView.axaml.cs",
+              "RelativeDocumentMoniker": "Views\\RegisterView.axaml.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\RegisterView.axaml.cs",
+              "RelativeToolTip": "Views\\RegisterView.axaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T19:53:52.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dish.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\Dish.cs",
+              "RelativeDocumentMoniker": "Data\\Dish.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\Dish.cs",
+              "RelativeToolTip": "Data\\Dish.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:59:58.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterView.axaml",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\RegisterView.axaml",
+              "RelativeDocumentMoniker": "Views\\RegisterView.axaml",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Views\\RegisterView.axaml",
+              "RelativeToolTip": "Views\\RegisterView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-08T19:53:52.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\User.cs",
+              "RelativeDocumentMoniker": "Data\\User.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\User.cs",
+              "RelativeToolTip": "Data\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:00:03.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\Role.cs",
+              "RelativeDocumentMoniker": "Data\\Role.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\Role.cs",
+              "RelativeToolTip": "Data\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:02:50.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\Login.cs",
+              "RelativeDocumentMoniker": "Data\\Login.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\Login.cs",
+              "RelativeToolTip": "Data\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T20:07:15.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DishService.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Services\\DishService.cs",
+              "RelativeDocumentMoniker": "Services\\DishService.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Services\\DishService.cs",
+              "RelativeToolTip": "Services\\DishService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:57:08.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "Data\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\DatabaseHelper.cs",
+              "RelativeToolTip": "Data\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T19:43:27.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CafeAvalonia.csproj",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\CafeAvalonia.csproj",
+              "RelativeDocumentMoniker": "CafeAvalonia.csproj",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\CafeAvalonia.csproj",
+              "RelativeToolTip": "CafeAvalonia.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T13:07:00.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T20:45:38.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "app.manifest",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\app.manifest",
+              "RelativeDocumentMoniker": "app.manifest",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\app.manifest",
+              "RelativeToolTip": "app.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2025-10-07T20:32:09.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\gilaz\\source\\repos\\CafeAvalonia\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:47:24.149Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 461,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="using:CafeAvalonia"
+             x:Class="CafeAvalonia.App">
+
+	<Application.Resources>
+		<Color x:Key="CustomAccentColor">#e6a5e3</Color>
+		<Color x:Key="CustomSuccessColor">#a5e6a8</Color>
+
+		<SolidColorBrush x:Key="CustomAccentBrush" Color="{StaticResource CustomAccentColor}"/>
+		<SolidColorBrush x:Key="CustomAccentForegroundBrush" Color="White"/>
+		<SolidColorBrush x:Key="CustomSuccessBrush" Color="{StaticResource CustomSuccessColor}"/>
+		<SolidColorBrush x:Key="CustomSuccessForegroundBrush" Color="#222222"/>
+	</Application.Resources>
+
+	<Application.Styles>
+		<FluentTheme />
+		<StyleInclude Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent.xaml"/>
+
+		<Style Selector="Window">
+			<Setter Property="Background" Value="#fdfdfd"/>
+		</Style>
+
+		<Style Selector="Border.NavBar">
+			<Setter Property="Background" Value="White"/>
+			<Setter Property="BoxShadow" Value="0 2 8 #00000020"/>
+		</Style>
+
+		<Style Selector="Button.NavButton">
+			<Setter Property="Background" Value="Transparent"/>
+			<Setter Property="BorderThickness" Value="0"/>
+			<Setter Property="Foreground" Value="#333333"/>
+			<Setter Property="FontSize" Value="15"/>
+			<Setter Property="FontWeight" Value="Medium"/>
+			<Setter Property="Padding" Value="18,10"/>
+			<Setter Property="Margin" Value="0,0,8,0"/>
+			<Setter Property="CornerRadius" Value="10"/>
+			<Style Selector="^:pointerover">
+				<Setter Property="Background" Value="#f0f0f0"/>
+			</Style>
+			<Style Selector="^:pressed">
+				<Setter Property="Background" Value="#e0e0e0"/>
+			</Style>
+		</Style>
+
+		<Style Selector="Button.AccentButton">
+			<Setter Property="Background" Value="{StaticResource CustomAccentBrush}"/>
+			<Setter Property="Foreground" Value="{StaticResource CustomAccentForegroundBrush}"/>
+			<Setter Property="BorderThickness" Value="0"/>
+			<Setter Property="FontSize" Value="15"/>
+			<Setter Property="FontWeight" Value="Medium"/>
+			<Setter Property="Padding" Value="18,10"/>
+			<Setter Property="CornerRadius" Value="10"/>
+			<Style Selector="^:pointerover">
+				<Setter Property="Background" Value="#d98cd9"/>
+			</Style>
+		</Style>
+
+		<Style Selector="Button.SuccessButton">
+			<Setter Property="Background" Value="{StaticResource CustomSuccessBrush}"/>
+			<Setter Property="Foreground" Value="{StaticResource CustomSuccessForegroundBrush}"/>
+			<Setter Property="BorderThickness" Value="0"/>
+			<Setter Property="FontSize" Value="15"/>
+			<Setter Property="FontWeight" Value="Medium"/>
+			<Setter Property="Padding" Value="18,10"/>
+			<Setter Property="CornerRadius" Value="10"/>
+			<Style Selector="^:pointerover">
+				<Setter Property="Background" Value="#90d993"/>
+			</Style>
+		</Style>
+
+		<Style Selector="ContentControl.MainContent">
+			<Setter Property="Background" Value="White"/>
+			<Setter Property="Padding" Value="24"/>
+		</Style>
+
+	
+
+		<Style Selector="Button.FormButton">
+			<Setter Property="Background" Value="{StaticResource CustomAccentBrush}"/>
+			<Setter Property="Foreground" Value="White"/>
+			<Setter Property="BorderThickness" Value="0"/>
+			<Setter Property="FontSize" Value="16"/>
+			<Setter Property="FontWeight" Value="SemiBold"/>
+			<Setter Property="Padding" Value="20,12"/>
+			<Setter Property="CornerRadius" Value="10"/>
+			<Style Selector="^:pointerover">
+				<Setter Property="Background" Value="#d98cd9"/>
+			</Style>
+		</Style>
+
+		<Style Selector="Button.LinkButton">
+			<Setter Property="Background" Value="Transparent"/>
+			
+			<Setter Property="BorderThickness" Value="0"/>
+			<Setter Property="FontSize" Value="14"/>
+			<Setter Property="Padding" Value="0"/>
+			<Setter Property="FontWeight" Value="Medium"/>
+				<Setter Property="Foreground" Value="#d98cd9"/>
+		</Style>
+	</Application.Styles>
+</Application>

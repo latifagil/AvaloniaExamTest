@@ -1,0 +1,103 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1000" d:DesignHeight="1000"
+        x:Class="CafeAvalonia.RegisterView"
+        Title="RegisterView">
+	<StackPanel Width="400" Margin="40" Spacing="20" HorizontalAlignment="Center" VerticalAlignment="Center">
+		<TextBlock Text="☕ CafeAvalonia"
+				   FontSize="28"
+				   FontWeight="Bold"
+				   Foreground="#e6a5e3"
+				   HorizontalAlignment="Center"/>
+
+		<TextBlock Text="Создайте новый аккаунт"
+				   FontSize="18"
+				   FontWeight="Bold"
+				   Foreground="#666"
+				   HorizontalAlignment="Center"/>
+
+		<StackPanel Width="250" Spacing="5" HorizontalAlignment="Center" VerticalAlignment="Center">
+
+			<TextBlock Text="Имя"
+				   FontSize="18"
+				   Foreground="#666"
+				   HorizontalAlignment="Left"/>
+
+			<TextBox Foreground="White"
+					 BorderBrush="#e6a5e3"
+					 Name="NameBox"/>
+
+			<TextBlock Text="Фамилия"
+				   FontSize="18"
+				   Foreground="#666"
+				   HorizontalAlignment="Left"/>
+
+			<TextBox Foreground="White"
+					 BorderBrush="#e6a5e3"
+					 Name="SurnameBox"/>
+
+			<TextBlock Text="Телефон"
+				   FontSize="18"
+				   Foreground="#666"
+				   HorizontalAlignment="Left"/>
+
+			<TextBox Foreground="White"
+					 BorderBrush="#e6a5e3"
+					 Name="PhoneBox"/>
+
+			<TextBlock Text="Почта"
+				   FontSize="18"
+				   Foreground="#666"
+				   HorizontalAlignment="Left"/>
+
+			<TextBox Foreground="White"
+					 BorderBrush="#e6a5e3"
+					 Name="MailBox"/>
+			
+			<TextBlock Text="Логин"
+				   FontSize="18"
+				   Foreground="#666"
+				   HorizontalAlignment="Left"/>
+
+			<TextBox Foreground="White"
+					 BorderBrush="#e6a5e3"
+					 Name="LoginBox"/>
+
+			<TextBlock Text="Пароль"
+				   FontSize="18"
+				   Foreground="#666"
+				   HorizontalAlignment="Left"/>
+
+			<TextBox Foreground="White"
+					 BorderBrush="#e6a5e3"
+					 Name="PasswordBox"
+					 PasswordChar="*"/>
+
+			<TextBlock Text="Подтвердите пароль"
+				   FontSize="18"
+				   Foreground="#666"
+				   HorizontalAlignment="Left"/>
+
+			<TextBox Foreground="White"
+					 BorderBrush="#e6a5e3"
+					 Name="ConfirmPasswordBox"
+					 PasswordChar="*"/>
+
+		</StackPanel>
+
+		<Button Name="RegisterButton"
+				Content="Зарегистрироваться"
+				Classes="FormButton"
+				HorizontalAlignment="Center"
+				Width="250"
+				Click="RegisterButton_Click"/>
+
+		<Button Name="GoToLoginButton"
+				Content="Уже есть аккаунт? Войдите"
+				Classes="LinkButton"
+				HorizontalAlignment="Center"
+				Click="BackToLoginButton_Click"/>
+	</StackPanel>
+</Window>

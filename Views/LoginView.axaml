@@ -1,0 +1,85 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="450" d:DesignHeight="600"
+        x:Class="CafeAvalonia.Views.LoginView"
+        Title="Вход / Регистрация"
+        Width="450" Height="650"
+        WindowStartupLocation="CenterScreen"
+        Background="#f0f2f5">
+	<Grid>
+		<Border Background="White" CornerRadius="10"
+                Margin="40" Padding="30"
+                BoxShadow="0 5px 20px rgba(0,0,0,0.1)">
+			<StackPanel Spacing="20">
+				<TextBlock Text="Добро пожаловать!"
+                           FontSize="28" FontWeight="Bold"
+                           HorizontalAlignment="Center"
+                           Foreground="#333"/>
+				<TextBlock Text="Вход в аккаунт"
+                           FontSize="20" FontWeight="SemiBold"
+                           HorizontalAlignment="Center"
+                           Foreground="#555" Margin="0,10,0,0"/>
+
+				<!-- Login Form -->
+				<StackPanel Name="LoginFormPanel" Spacing="15">
+					<TextBox Name="LoginUsernameTextBox" Watermark="Email / Логин" Height="45"
+                             Background="#f8f8f8" BorderBrush="#e0e0e0" CornerRadius="8" Padding="10"/>
+					<TextBox Name="LoginPasswordTextBox" Watermark="Пароль" Height="45"
+                             PasswordChar="*" Background="#f8f8f8" BorderBrush="#e0e0e0" CornerRadius="8" Padding="10"/>
+					<Button Content="Войти" Name="LoginButton" Click="LoginButton_Click"
+                            Height="50" Background="#6a1b9a" Foreground="White" CornerRadius="10"
+                            FontSize="18" FontWeight="Bold"/>
+				</StackPanel>
+
+				<!-- Switch to Register -->
+				<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="5" Margin="0,10,0,0">
+					<TextBlock Text="Нет аккаунта?" Foreground="#555"/>
+					<Button Content="Зарегистрироваться"
+                            Classes="link"
+                            Background="Transparent" BorderBrush="Transparent"
+                            Foreground="#6a1b9a"
+                            Click="ShowRegistrationForm_Click"/>
+				</StackPanel>
+
+				<!-- Registration Form -->
+				<StackPanel Name="RegistrationFormPanel" Spacing="15" IsVisible="False">
+					<TextBlock Text="Регистрация нового аккаунта"
+                               FontSize="20" FontWeight="SemiBold"
+                               HorizontalAlignment="Center"
+                               Foreground="#555" Margin="0,10,0,0"/>
+
+					<TextBox Name="RegFirstNameTextBox" Watermark="Имя" Height="45"
+                             Background="#f8f8f8" BorderBrush="#e0e0e0" CornerRadius="8" Padding="10"/>
+					<TextBox Name="RegLastNameTextBox" Watermark="Фамилия (необязательно)" Height="45"
+                             Background="#f8f8f8" BorderBrush="#e0e0e0" CornerRadius="8" Padding="10"/>
+					<TextBox Name="RegPhoneTextBox" Watermark="Телефон (необязательно)" Height="45"
+                             Background="#f8f8f8" BorderBrush="#e0e0e0" CornerRadius="8" Padding="10"/>
+					<TextBox Name="RegEmailTextBox" Watermark="Email" Height="45"
+                             Background="#f8f8f8" BorderBrush="#e0e0e0" CornerRadius="8" Padding="10"/>
+					<TextBox Name="RegUsernameTextBox" Watermark="Логин" Height="45"
+                             Background="#f8f8f8" BorderBrush="#e0e0e0" CornerRadius="8" Padding="10"/>
+					<TextBox Name="RegPasswordTextBox" Watermark="Пароль" Height="45"
+                             PasswordChar="*" Background="#f8f8f8" BorderBrush="#e0e0e0" CornerRadius="8" Padding="10"/>
+					<TextBox Name="RegConfirmPasswordTextBox" Watermark="Подтвердите пароль" Height="45"
+                             PasswordChar="*" Background="#f8f8f8" BorderBrush="#e0e0e0" CornerRadius="8" Padding="10"/>
+
+					<Button Content="Зарегистрироваться" Name="RegisterButton" Click="RegisterButton_Click"
+                            Height="50" Background="#ffc107" Foreground="White" CornerRadius="10"
+                            FontSize="18" FontWeight="Bold"/>
+
+					<!-- Switch back to Login -->
+					<StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="5" Margin="0,10,0,0">
+						<TextBlock Text="Уже есть аккаунт?" Foreground="#555"/>
+						<Button Content="Войти"
+                                Classes="link"
+                                Background="Transparent" BorderBrush="Transparent"
+                                Foreground="#6a1b9a"
+                                Click="ShowLoginForm_Click"/>
+					</StackPanel>
+				</StackPanel>
+			</StackPanel>
+		</Border>
+	</Grid>
+</Window>
